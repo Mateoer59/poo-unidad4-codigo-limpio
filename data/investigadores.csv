@@ -1,0 +1,4 @@
+id,contenidoId,tipoRelacion,nombre,especialidad,institucion
+301,3,PRINCIPAL,Neil deGrasse Tyson,Astrofísica,Hayden Planetarium
+302,3,COLABORADOR,Ann Druyan,Divulgación Científica,Cosmos Studios
+303,3,COLABORADOR,Steven Soter,Ciencias Planetarias,Universidad de Cornell
